@@ -1,0 +1,19 @@
+# Ambiente virtual
+venv/
+.env/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Imagens
+*.jpg
+*.jpeg
+*.png
+*.tiff
+*.bmp
+
+# Python
+__pycache__/
+*.pyc
