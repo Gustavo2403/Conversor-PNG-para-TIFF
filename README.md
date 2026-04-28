@@ -34,8 +34,10 @@ Esse processo melhora significativamente a qualidade das imagens para uso em sis
 ▶️ Como executar
 Instale as dependências:
  - pip install opencv-python tqdm
+   
 Execute o script:
- - python conversor.py
+ - python normal.py
+   
 Selecione:
  - Pasta de entrada (imagens)
  - Pasta de saída (arquivos .tiff)
